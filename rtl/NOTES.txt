@@ -1,0 +1,11 @@
+Keep your existing generated VexRiscv_min.v in the project.
+
+These RTL files are the custom SoC pieces only:
+- soc_top.v
+- instruction_rom.v
+- data_ram.v
+- simple_bus.v
+- wishbone_adapter.v
+- uart_peripheral.v
+- uart_tx.v
+- accelerator.v

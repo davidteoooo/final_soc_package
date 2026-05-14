@@ -1,0 +1,11 @@
+Sample pattern: centered 3x3 white square on black background.
+gold_valid=
+[[1530 1020 1530]
+ [1020    0 1020]
+ [1530 1020 1530]]
+gold_frame=
+[[1530 1020 1530    0    0]
+ [1020    0 1020    0    0]
+ [1530 1020 1530    0    0]
+ [   0    0    0    0    0]
+ [   0    0    0    0    0]]
